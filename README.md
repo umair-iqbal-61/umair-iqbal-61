@@ -1,6 +1,6 @@
 # Hi 👋, I'm Umair Iqbal
 
-### Front-end Developer
+### `Front-end Developer`
 
 <p align="left"> <a href="https://twitter.com/_umair_iqbal" target="blank"><img src="https://img.shields.io/twitter/follow/_umair_iqbal?logo=twitter&style=for-the-badge" alt="_umair_iqbal" /></a> </p>
 
