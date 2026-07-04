@@ -8,9 +8,9 @@
 
 - 📫 How to reach me **ui0886342@gmail.com**
 
-- 👨‍💻 All of my projects are available at **[https://umair-portfolio-xi.vercel.app/](https://umair-portfolio-xi.vercel.app/)**
+- 👨‍💻 All of my projects are available at **[https://umairiqbal.tech/](https://umairiqbal.tech)**
 
-- 📄 Know about my experiences **[https://drive.google.com/file/d/1QQj0dgXdKXH5Yq4bZoBp5Y8MDI2lYQ06/view?usp=sharing](https://drive.google.com/file/d/1QQj0dgXdKXH5Yq4bZoBp5Y8MDI2lYQ06/view?usp=sharing)**
+- 📄 Know about my experiences **[https://drive.google.com/file/d/1QQj0dgXdKXH5Yq4bZoBp5Y8MDI2lYQ06/view?usp=sharing](https://drive.google.com/file/d/1OErcWMLMQUD03EBffx55Ci09yyi5BJgj/view?usp=sharing)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
