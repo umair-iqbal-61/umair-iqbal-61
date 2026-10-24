@@ -1,12 +1,10 @@
 # Hi 👋, I'm Umair Iqbal
 
-### `Front-end Developer`
+### `Full-Stack Developer`
 
 <p align="left"> <a href="https://twitter.com/umairiqbal61" target="blank"><img src="https://img.shields.io/twitter/follow/umairiqbal61?logo=twitter&style=for-the-badge" alt="umairiqbal61" /></a> </p>
 
-- 🌱 I'm currently learning **Back-end Development**
-
-- 📫 How to reach me **ui0886342@gmail.com**
+- 📫 How to reach me **umair@umairiqbal.dev**
 
 - 👨‍💻 All of my projects are available at **[https://umairiqbal.tech/](https://umairiqbal.tech)**
 
